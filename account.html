@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account - Mood Space</title>
+
+    <link rel="stylesheet"
+          href="../css/style.css">
+
+    <link rel="stylesheet"
+          href="../css/forms.css">
+
+</head>
+
+<body>
+
+    <div class="form-page">
+
+        <div class="form-container">
+
+            <h1>Create Your Account</h1>
+
+            <p>
+                Tell us a little about yourself.
+            </p>
+
+            <form onsubmit="createAccount(event)">
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Age</label>
+                        <input type="number"
+                               min="1"
+                               max="100"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Date of Birth</label>
+                        <input type="date"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Gender</label>
+
+                        <select required>
+
+                            <option value="">
+                                Select
+                            </option>
+
+                            <option>
+                                Female
+                            </option>
+
+                            <option>
+                                Male
+                            </option>
+
+                            <option>
+                                Prefer not to say
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="input-group">
+                        <label>Phone Number</label>
+
+                        <input type="tel"
+                               placeholder="Enter phone number"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email</label>
+
+                        <input type="email"
+                               placeholder="Enter email"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>City</label>
+
+                        <input type="text"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Occupation</label>
+
+                        <input type="text"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Username</label>
+
+                        <input type="text"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password</label>
+
+                        <input type="password"
+                               id="newPassword"
+                               required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Confirm Password</label>
+
+                        <input type="password"
+                               id="confirmPassword"
+                               required>
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        What usually helps you feel better?
+                    </label>
+
+                    <textarea
+                        rows="4"
+                        placeholder="Write something...">
+                    </textarea>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>
+                        What would you like to use Mood Space for?
+                    </label>
+
+                    <div class="checkbox-container">
+
+                        <label>
+                            <input type="checkbox">
+                            Understanding my emotions
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Tracking my mood
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Reducing stress
+                        </label>
+
+                        <label>
+                            <input type="checkbox">
+                            Daily self-reflection
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <p id="accountMessage"
+                   class="account-message">
+                </p>
+
+
+                <button type="submit"
+                        class="main-button">
+
+                    Create Account
+
+                </button>
+
+
+                <a href="../index.html"
+                   class="back-link">
+
+                    Back to Login
+
+                </a>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <script src="../js/account.js"></script>
+
+</body>
+</html>

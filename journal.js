@@ -1,0 +1,1 @@
+console.log("Mood Space journal system loaded.");

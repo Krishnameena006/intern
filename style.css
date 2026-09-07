@@ -1,1 +1,37 @@
-body{font-family:Arial;margin:0}header{display:flex;justify-content:space-between;padding:20px;background:#00bcd4;color:#fff}.hero{padding:100px 20px;background:#eef8fb}.card{padding:20px;margin:10px;background:#fff;box-shadow:0 2px 8px #ccc}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background:
+        linear-gradient(
+            rgba(248, 241, 231, 0.88),
+            rgba(248, 241, 231, 0.88)
+        ),
+        url("https://www.online-therapy.com/blog/wp-content/uploads/2018/08/Mood-Swings-in-Everyday-Life.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    color: #4b2e20;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: #6b4632;
+}

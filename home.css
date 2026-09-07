@@ -1,0 +1,209 @@
+.navbar {
+    width: 100%;
+
+    padding: 20px 50px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: rgba(255, 253, 249, 0.94);
+
+    border-bottom: 1px solid #d7c3b4;
+}
+
+.brand {
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #4b2e20;
+}
+
+.navbar nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+
+    color: #6b4632;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+.navbar nav a:hover {
+    color: #4b2e20;
+}
+
+.profile-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex !important;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #6b4632;
+
+    color: white !important;
+
+    font-size: 16px !important;
+}
+
+.home-container {
+    min-height: calc(100vh - 79px);
+
+    padding: 70px 8%;
+}
+
+.welcome-section {
+    max-width: 750px;
+
+    margin-bottom: 60px;
+}
+
+.small-title {
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    font-weight: bold;
+
+    color: #8b6249;
+
+    margin-bottom: 12px;
+}
+
+.welcome-section h1 {
+    font-size: 48px;
+
+    margin-bottom: 20px;
+}
+
+.welcome-section > p:not(.small-title) {
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    color: #705b4e;
+
+    margin-bottom: 30px;
+}
+
+.home-button {
+    display: inline-block;
+
+    padding: 14px 24px;
+
+    background: #6b4632;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+}
+
+.home-button:hover {
+    background: #4b2e20;
+}
+
+.feature-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.feature-card {
+    background: rgba(255, 253, 249, 0.94);
+
+    border: 1px solid #d4bbaa;
+
+    border-radius: 16px;
+
+    padding: 25px;
+
+    text-decoration: none;
+
+    color: #4b2e20;
+
+    transition: 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 25px
+        rgba(75, 46, 32, 0.12);
+}
+
+.feature-card h2 {
+    font-size: 19px;
+
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    color: #806b5d;
+}
+
+@media (max-width: 1000px) {
+
+    .feature-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .navbar {
+        padding: 18px 25px;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .welcome-section h1 {
+        font-size: 36px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+}

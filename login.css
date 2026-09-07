@@ -1,0 +1,161 @@
+.login-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+.login-card {
+    width: 420px;
+
+    background: rgba(255, 253, 249, 0.96);
+
+    padding: 45px;
+
+    border-radius: 20px;
+
+    border: 2px solid #8b6249;
+
+    box-shadow: 0 15px 40px rgba(75, 46, 32, 0.18);
+
+    text-align: center;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #6b4632;
+    color: #fffdf9;
+
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.login-card h1 {
+    font-size: 32px;
+
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 14px;
+
+    color: #806b5d;
+
+    margin-bottom: 30px;
+}
+
+.input-group {
+    text-align: left;
+
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid #b99d88;
+    border-radius: 10px;
+
+    background: #fffdf9;
+
+    outline: none;
+
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    border-color: #6b4632;
+
+    box-shadow: 0 0 0 3px rgba(107, 70, 50, 0.1);
+}
+
+.main-button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #6b4632;
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.main-button:hover {
+    background: #4b2e20;
+}
+
+.error-message {
+    display: none;
+
+    color: #a94442;
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+}
+
+.create-text {
+    margin-top: 22px;
+
+    font-size: 14px;
+
+    color: #806b5d;
+}
+
+.create-text a {
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+.create-text a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+
+    .login-page {
+        padding: 20px;
+    }
+
+    .login-card {
+        width: 100%;
+
+        padding: 30px 25px;
+    }
+
+    .login-card h1 {
+        font-size: 28px;
+    }
+}
